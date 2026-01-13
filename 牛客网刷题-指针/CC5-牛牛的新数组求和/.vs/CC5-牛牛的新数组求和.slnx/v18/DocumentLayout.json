@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\my_ideal\\\u6570\u636E\u7ED3\u6784C\u8BED\u8A00\u7248\\\u725B\u5BA2\u7F51\u5237\u9898-\u6307\u9488\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:2:0:{E13180A5-8FF4-47B1-9B0D-52AF76F5D88A}|CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.vcxproj|C:\\Users\\user\\Desktop\\my_ideal\\\u6570\u636E\u7ED3\u6784C\u8BED\u8A00\u7248\\\u725B\u5BA2\u7F51\u5237\u9898-\u6307\u9488\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:2:0:{E13180A5-8FF4-47B1-9B0D-52AF76F5D88A}|CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.vcxproj|solutionrelative:CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:1:0:{E13180A5-8FF4-47B1-9B0D-52AF76F5D88A}|CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.vcxproj|C:\\Users\\user\\Desktop\\my_ideal\\\u6570\u636E\u7ED3\u6784C\u8BED\u8A00\u7248\\\u725B\u5BA2\u7F51\u5237\u9898-\u6307\u9488\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:1:0:{E13180A5-8FF4-47B1-9B0D-52AF76F5D88A}|CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.vcxproj|solutionrelative:CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\my_ideal\\\u6570\u636E\u7ED3\u6784C\u8BED\u8A00\u7248\\\u725B\u5BA2\u7F51\u5237\u9898-\u6307\u9488\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c",
+              "RelativeDocumentMoniker": "CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c",
+              "ToolTip": "C:\\Users\\user\\Desktop\\my_ideal\\\u6570\u636E\u7ED3\u6784C\u8BED\u8A00\u7248\\\u725B\u5BA2\u7F51\u5237\u9898-\u6307\u9488\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c",
+              "RelativeToolTip": "CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c",
+              "ViewState": "AgIAAFEAAAAAAAAAAADwv2sAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-01-12T07:54:09.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\my_ideal\\\u6570\u636E\u7ED3\u6784C\u8BED\u8A00\u7248\\\u725B\u5BA2\u7F51\u5237\u9898-\u6307\u9488\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c",
+              "RelativeDocumentMoniker": "CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c",
+              "ToolTip": "C:\\Users\\user\\Desktop\\my_ideal\\\u6570\u636E\u7ED3\u6784C\u8BED\u8A00\u7248\\\u725B\u5BA2\u7F51\u5237\u9898-\u6307\u9488\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C\\CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c",
+              "RelativeToolTip": "CC5-\u725B\u725B\u7684\u65B0\u6570\u7EC4\u6C42\u548C.c",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAuwF4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-01-12T06:41:03.825Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
