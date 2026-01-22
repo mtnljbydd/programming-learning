@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\my_ideal\\\u30103\u3011\u6570\u636E\u7ED3\u6784C\u8BED\u8A00\u7248\\\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868\\\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00C5EA13-5435-4725-8CA4-BE9D810CAC16}|\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868.vcxproj|C:\\Users\\user\\Desktop\\my_ideal\\\u30103\u3011\u6570\u636E\u7ED3\u6784C\u8BED\u8A00\u7248\\\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868\\\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868\\\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{00C5EA13-5435-4725-8CA4-BE9D810CAC16}|\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868.vcxproj|solutionrelative:\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868.c",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\my_ideal\\\u30103\u3011\u6570\u636E\u7ED3\u6784C\u8BED\u8A00\u7248\\\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868\\\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868\\\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868.c",
+              "RelativeDocumentMoniker": "\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868.c",
+              "ToolTip": "C:\\Users\\user\\Desktop\\my_ideal\\\u30103\u3011\u6570\u636E\u7ED3\u6784C\u8BED\u8A00\u7248\\\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868\\\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868\\\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868.c",
+              "RelativeToolTip": "\u725B\u5BA2\u7F51\u5237\u9898-\u94FE\u8868.c",
+              "ViewState": "AgIAADIBAAAAAAAAAADwvzoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-01-14T01:35:02.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
